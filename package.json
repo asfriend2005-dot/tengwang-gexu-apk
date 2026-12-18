@@ -1,0 +1,21 @@
+{
+  "name": "jiangshang-qilou-apk",
+  "version": "25.0.0",
+  "description": "《江上七楼》国风《滕王阁序》行舟唱诵与飞花挑战安卓版（Capacitor APK）",
+  "private": true,
+  "scripts": {
+    "sync": "npx cap sync android",
+    "unpack": "py scripts/unpack_v24.py"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/app": "^6.0.2",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/filesystem": "^6.0.2",
+    "@capacitor/share": "^6.0.3",
+    "@capacitor/status-bar": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

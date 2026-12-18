@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">滕王阁序</string>
+    <string name="title_activity_main">滕王阁序</string>
+    <string name="package_name">com.tengwang.jiangshangqilou</string>
+    <string name="custom_url_scheme">com.tengwang.jiangshangqilou</string>
+</resources>
